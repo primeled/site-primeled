@@ -67,8 +67,11 @@ export function Hero({ onOpenQuote, googleData }: HeroProps) {
           <div className="order-2 flex flex-col items-center text-center lg:order-1 lg:col-span-3 lg:items-start lg:text-left lg:pb-14">
             <Quote className="h-7 w-7 fill-[#141414] text-[#141414]" />
             <p className="mt-3 text-sm leading-relaxed font-medium text-[#404040]">
-              “[DEPOIMENTO_HERO] — Painel com brilho incrível e equipe super pontual. Fez toda a
-              diferença no nosso evento!”
+              “Ótimo atendimento, bom preço, responsáveis, ótima qualidade. Voltarei a fechar mais
+              vezes. Recomendo.”
+            </p>
+            <p className="mt-1.5 text-xs font-semibold text-[#525252]">
+              — Juliana Mesquita • Google 5.0 ★
             </p>
             <div className="mt-6">
               <p className="text-3xl font-extrabold tracking-tight text-[#141414]">

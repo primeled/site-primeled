@@ -18,9 +18,9 @@ export const SITE_CONFIG = {
     'Olá, equipe Prime LED Eventos! Gostaria de solicitar um orçamento para locação de painel de LED no Rio de Janeiro.',
   serviceArea: 'Atendemos em todo o estado do Rio de Janeiro',
 
-  // [PLACEHOLDER_GOOGLE]: Fallback usado enquanto a API ao vivo não é configurada
+  // Dados do Perfil da Empresa no Google Maps
   googleRating: '5.0',
-  googleReviewCount: 'Avaliações Reais',
+  googleReviewCount: '100% 5 estrelas',
   googleProfileUrl: 'https://maps.app.goo.gl/Zsz3DJ8i3FPUoCXm6',
 
   // Métricas de autoridade
@@ -200,43 +200,83 @@ export interface TestimonialItem {
 export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'rev-1',
-    author: '[NOME_CLIENTE_1]',
-    roleOrEvent: 'Evento Corporativo • 2026',
+    author: 'Juliana Mesquita',
+    roleOrEvent: 'Avaliação no Google • um mês atrás',
     rating: 5,
     quote:
-      '[DEPOIMENTO_REAL_GOOGLE_1] — Equipe extremamente pontual, montagem impecável antes do horário combinado e imagem do painel impressionante.',
+      'Passando pra avaliar o led e a empresa. Ótimo atendimento, bom preço, responsáveis, ótima qualidade. Muito bom. Voltarei a fechar mais vezes. Recomendo.',
     sourceLabel: 'Avaliação verificada no Google',
-    printPlaceholderLabel: '[PRINT_AVALIACAO_GOOGLE_1]',
+    printPlaceholderLabel: 'Google Verificado',
   },
   {
     id: 'rev-2',
-    author: '[NOME_CLIENTE_2]',
-    roleOrEvent: 'Casamento & Recepção • 2026',
+    author: 'Bárbara Maria',
+    roleOrEvent: 'Avaliação no Google • 5 estrelas',
     rating: 5,
     quote:
-      '[DEPOIMENTO_REAL_GOOGLE_2] — Atendimento rápido desde o orçamento até o suporte técnico durante toda a festa. Nota 10!',
+      'Desde o primeiro contato, fui surpreendida pelo profissionalismo, qualidade do atendimento e atenção em cada detalhe. Toda a estrutura oferecida e o suporte durante todo o processo fizeram a diferença. Recomendo de olhos fechados!',
     sourceLabel: 'Avaliação verificada no Google',
-    printPlaceholderLabel: '[PRINT_AVALIACAO_GOOGLE_2]',
+    printPlaceholderLabel: 'Google Verificado',
   },
   {
     id: 'rev-3',
-    author: '[NOME_CLIENTE_3]',
-    roleOrEvent: 'Show & Festival Outdoor • 2026',
+    author: 'Denis De Lima Pereira',
+    roleOrEvent: 'Avaliação no Google • uma semana atrás',
     rating: 5,
     quote:
-      '[DEPOIMENTO_REAL_GOOGLE_3] — Mesmo debaixo de sol forte, o painel manteve brilho e nitidez absurdos. Recomendamos de olhos fechados.',
+      'Ótima experiência, profissionalismo e comprometimento com os serviços oferecidos!! Recomendo para todos que precisam de uma ótima prestação de serviços!! Super indico!!!!',
     sourceLabel: 'Avaliação verificada no Google',
-    printPlaceholderLabel: '[PRINT_AVALIACAO_GOOGLE_3]',
+    printPlaceholderLabel: 'Google Verificado',
   },
   {
     id: 'rev-4',
-    author: '[NOME_CLIENTE_4]',
-    roleOrEvent: 'Feira & Stand Comercial • 2026',
+    author: 'Ellysa Lopes',
+    roleOrEvent: 'Avaliação no Google • um mês atrás',
     rating: 5,
     quote:
-      '[DEPOIMENTO_REAL_GOOGLE_4] — Nosso stand foi o mais visitado do pavilhão graças ao painel de LED. Suporte técnico nota mil.',
+      'Gostaria de deixar meu agradecimento a toda a equipe pelo excelente atendimento e suporte prestado do início ao fim. Agradeço por toda a atenção, paciência e disponibilidade para esclarecer cada dúvida.',
     sourceLabel: 'Avaliação verificada no Google',
-    printPlaceholderLabel: '[PRINT_AVALIACAO_GOOGLE_4]',
+    printPlaceholderLabel: 'Google Verificado',
+  },
+  {
+    id: 'rev-5',
+    author: 'Neo Print',
+    roleOrEvent: 'Avaliação no Google • 3 semanas atrás',
+    rating: 5,
+    quote:
+      'A empresa é ótima! Atendimento bom e técnico muito gente boa que ficou no evento.',
+    sourceLabel: 'Avaliação verificada no Google',
+    printPlaceholderLabel: 'Google Verificado',
+  },
+  {
+    id: 'rev-6',
+    author: 'Lineu Rocha',
+    roleOrEvent: 'Avaliação no Google • 3 semanas atrás',
+    rating: 5,
+    quote:
+      'Tive uma experiência muito boa. Educados, pontuais e atenciosos. Recomendo.',
+    sourceLabel: 'Avaliação verificada no Google',
+    printPlaceholderLabel: 'Google Verificado',
+  },
+  {
+    id: 'rev-7',
+    author: 'Danielle Silva',
+    roleOrEvent: 'Avaliação no Google • um mês atrás',
+    rating: 5,
+    quote:
+      'Serviço simplesmente perfeito, tudo muito bem alinhado! Ótimos profissionais!',
+    sourceLabel: 'Avaliação verificada no Google',
+    printPlaceholderLabel: 'Google Verificado',
+  },
+  {
+    id: 'rev-8',
+    author: 'Orthopride Botafogo',
+    roleOrEvent: 'Avaliação no Google • um mês atrás',
+    rating: 5,
+    quote:
+      'Serviço e produto de muita qualidade, ótimos profissionais!',
+    sourceLabel: 'Avaliação verificada no Google',
+    printPlaceholderLabel: 'Google Verificado',
   },
 ];
 
