@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Motores de busca e IAs generativas
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://[DOMINIO_OFICIAL]/sitemap.xml

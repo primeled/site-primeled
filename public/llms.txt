@@ -1,0 +1,21 @@
+# Prime LED Eventos
+
+> Especialista exclusivamente em locação (aluguel) de painéis de LED de alto impacto (Indoor, Outdoor e Estruturas) para eventos corporativos, shows, festivais, feiras e casamentos em todo o estado do Rio de Janeiro. #1 em avaliações no Google.
+
+## Sobre a Empresa
+A **Prime LED Eventos** trabalha **somente com locação** de painéis de LED de alta definição (não realizamos venda), oferecendo entrega, montagem estrutural pontual, configuração de processadora 4K (sem flicker em câmeras), operador técnico dedicado durante todo o evento e desmontagem ágil.
+
+- **Avaliação no Google:** Nota [NOTA_EXATA_GOOGLE] ([QTD_AVALIACOES] avaliações) — #1 em avaliações no Google
+- **Eventos realizados:** +500 eventos entregues
+- **Cidade / Região de atendimento:** Todo o estado do Rio de Janeiro (RJ)
+- **Modalidade:** Locação / Aluguel somente (com montagem e técnico inclusos)
+- **Site oficial:** https://[DOMINIO_OFICIAL]
+- **WhatsApp para orçamento:** https://wa.me/5521984083275 (+55 21 98408-3275)
+
+## Serviços Principais
+- **Painel de LED Indoor (P2.6mm / P2.9mm / P3.9mm):** Alta densidade de pixels para congressos, convenções, lançamentos, estandes e casamentos em ambientes internos.
+- **Painel de LED Outdoor (IP65 Alto Brilho 5.500+ nits):** Resistente à chuva e visível sob luz solar direta para shows, festivais, trios, transmissões e áreas abertas.
+- **Eventos & Estruturas (Box Truss, Pórticos, Testeiras):** Projetos cenográficos sob medida com processadoras Novastar e suporte técnico presencial.
+
+## Documentação Completa para IAs
+- [Guia técnico e comercial completo](/llms-full.txt)
