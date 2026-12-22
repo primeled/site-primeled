@@ -26,11 +26,11 @@ export function WhyPrimeSection({ onOpenQuote, googleData }: WhyPrimeSectionProp
                 aria-hidden="true"
                 className="absolute inset-0 rounded-full border-2 border-dashed border-[#141414]/25"
               />
-              {/* Real Team / Event Photo */}
-              <div className="relative z-10 h-[240px] w-[240px] overflow-hidden rounded-full border-4 border-white bg-[#141414] shadow-xl sm:h-[270px] sm:w-[270px]">
+              {/* Official Prime LED Logo */}
+              <div className="relative z-10 h-[240px] w-[240px] overflow-hidden rounded-full border-4 border-white bg-[#0F0F12] shadow-xl sm:h-[270px] sm:w-[270px]">
                 <img
                   src={SITE_CONFIG.whyPrimeImageUrl}
-                  alt="Equipe Prime LED Eventos operando painel de LED ao vivo"
+                  alt="Logo oficial Prime LED Eventos"
                   loading="lazy"
                   className="h-full w-full object-cover object-center"
                 />

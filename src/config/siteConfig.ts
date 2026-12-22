@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
   brandName: 'Prime LED Eventos',
   logoUrl: '/images/site/logo.jpg',
   heroImageUrl: '/images/site/hero-panel.jpg',
-  whyPrimeImageUrl: '/images/site/why-prime.jpg',
+  whyPrimeImageUrl: '/images/site/logo.jpg',
 
   // WhatsApp oficial (DDI + DDD + Número)
   whatsappNumber: '5521984083275',
