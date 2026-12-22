@@ -10,11 +10,11 @@ interface RevealProps {
 }
 
 const DIRECTION_HIDDEN_CLASS: Record<RevealDirection, string> = {
-  up: 'opacity-0 translate-y-8',
-  down: 'opacity-0 -translate-y-8',
-  left: 'opacity-0 translate-x-8',
-  right: 'opacity-0 -translate-x-8',
-  scale: 'opacity-0 scale-95',
+  up: 'opacity-0 translate-y-12 scale-[0.98]',
+  down: 'opacity-0 -translate-y-12 scale-[0.98]',
+  left: 'opacity-0 translate-x-10',
+  right: 'opacity-0 -translate-x-10',
+  scale: 'opacity-0 scale-90',
 };
 
 export function Reveal({

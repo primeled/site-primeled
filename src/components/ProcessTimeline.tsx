@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { PROCESS_STEPS } from '../config/siteConfig';
 import { Reveal } from './Reveal';
@@ -7,8 +8,28 @@ interface ProcessTimelineProps {
 }
 
 export function ProcessTimeline({ onOpenQuote }: ProcessTimelineProps) {
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const [lineProgress, setLineProgress] = useState(0);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const el = sectionRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const viewH = window.innerHeight;
+      const total = rect.height + viewH * 0.3;
+      const current = viewH * 0.75 - rect.top;
+      const pct = Math.min(100, Math.max(0, (current / total) * 100));
+      setLineProgress(pct);
+    };
+
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section ref={sectionRef} className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <Reveal>
           <div className="text-center">
@@ -25,12 +46,18 @@ export function ProcessTimeline({ onOpenQuote }: ProcessTimelineProps) {
           </div>
         </Reveal>
 
-        {/* Timeline matching "My Work Experience" 1:1 */}
+        {/* Timeline matching "My Work Experience" 1:1 with scroll-linked yellow progress */}
         <div className="relative mt-12 space-y-10 md:space-y-12">
-          {/* Vertical dashed line on desktop */}
+          {/* Vertical dashed base line on desktop */}
           <div
             aria-hidden="true"
             className="absolute top-3 bottom-3 left-4 hidden w-px border-l-2 border-dashed border-[#141414]/20 md:left-1/2 md:block md:-translate-x-1/2"
+          />
+          {/* Scroll-linked yellow gradient fill line */}
+          <div
+            aria-hidden="true"
+            style={{ height: `${lineProgress}%` }}
+            className="absolute top-3 left-4 hidden w-[3px] rounded-full bg-gradient-to-b from-[#FFF04B] via-[#FFE01B] to-[#FFC700] transition-[height] duration-150 ease-out md:left-1/2 md:block md:-translate-x-1/2"
           />
 
           {PROCESS_STEPS.map((item, idx) => {

@@ -23,7 +23,7 @@ export function Hero({ onOpenQuote, googleData }: HeroProps) {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const parallaxOffset = scrollY * 0.08;
+  const parallaxOffset = scrollY * 0.16;
 
   return (
     <section

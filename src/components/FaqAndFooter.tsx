@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, ChevronDown } from 'lucide-react';
 import { FAQ_ITEMS, SITE_CONFIG } from '../config/siteConfig';
+import { Reveal } from './Reveal';
 
 interface FaqAndFooterProps {
   onOpenQuote: (context?: string) => void;
@@ -40,30 +41,29 @@ export function FaqAndFooter({ onOpenQuote }: FaqAndFooterProps) {
             {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openIndex === idx;
               return (
-                <div
-                  key={item.question}
-                  className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/5 transition"
-                >
-                  <button
-                    type="button"
-                    onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left"
-                  >
-                    <span className="text-sm font-bold text-[#141414] sm:text-base">
-                      {item.question}
-                    </span>
-                    <ChevronDown
-                      className={`h-5 w-5 shrink-0 text-[#141414] rounded-full bg-gradient-to-r from-[#FFF04B] to-[#FFC700] p-0.5 transition-transform ${
-                        isOpen ? 'rotate-180' : ''
-                      }`}
-                    />
-                  </button>
-                  {isOpen && (
-                    <div className="border-t border-black/5 px-5 py-4 text-sm leading-relaxed text-[#525252]">
-                      {item.answer}
-                    </div>
-                  )}
-                </div>
+                <Reveal key={item.question} delayMs={idx * 70}>
+                  <div className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/5 transition">
+                    <button
+                      type="button"
+                      onClick={() => setOpenIndex(isOpen ? null : idx)}
+                      className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left"
+                    >
+                      <span className="text-sm font-bold text-[#141414] sm:text-base">
+                        {item.question}
+                      </span>
+                      <ChevronDown
+                        className={`h-5 w-5 shrink-0 text-[#141414] rounded-full bg-gradient-to-r from-[#FFF04B] to-[#FFC700] p-0.5 transition-transform ${
+                          isOpen ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
+                    {isOpen && (
+                      <div className="border-t border-black/5 px-5 py-4 text-sm leading-relaxed text-[#525252]">
+                        {item.answer}
+                      </div>
+                    )}
+                  </div>
+                </Reveal>
               );
             })}
           </div>

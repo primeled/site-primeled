@@ -20,9 +20,21 @@ const RIGHT_LINKS = [
 export function Navbar({ onOpenQuote }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [activeSection, setActiveSection] = useState('#inicio');
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const sectionIds = ['inicio', 'servicos', 'portfolio', 'avaliacoes', 'duvidas'];
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+      const scrollPos = window.scrollY + 180;
+      for (let i = sectionIds.length - 1; i >= 0; i--) {
+        const el = document.getElementById(sectionIds[i]);
+        if (el && el.offsetTop <= scrollPos) {
+          setActiveSection(`#${sectionIds[i]}`);
+          break;
+        }
+      }
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -48,7 +60,11 @@ export function Navbar({ onOpenQuote }: NavbarProps) {
             <a
               key={item.href}
               href={item.href}
-              className="rounded-full px-4 py-2 text-sm font-medium text-white/85 transition hover:bg-white/10 hover:text-[#FFE01B]"
+              className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+                activeSection === item.href
+                  ? 'bg-white/10 text-[#FFE01B]'
+                  : 'text-white/85 hover:bg-white/10 hover:text-[#FFE01B]'
+              }`}
             >
               {item.label}
             </a>
@@ -81,7 +97,11 @@ export function Navbar({ onOpenQuote }: NavbarProps) {
             <a
               key={item.href}
               href={item.href}
-              className="rounded-full px-4 py-2 text-sm font-medium text-white/85 transition hover:bg-white/10 hover:text-[#FFE01B]"
+              className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+                activeSection === item.href
+                  ? 'bg-white/10 text-[#FFE01B]'
+                  : 'text-white/85 hover:bg-white/10 hover:text-[#FFE01B]'
+              }`}
             >
               {item.label}
             </a>
