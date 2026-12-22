@@ -20,7 +20,7 @@ export const SITE_CONFIG = {
 
   // Dados do Perfil da Empresa no Google Maps
   googleRating: '5.0',
-  googleReviewCount: '100% 5 estrelas',
+  googleReviewCount: '74 avaliações',
   googleProfileUrl: 'https://maps.app.goo.gl/Zsz3DJ8i3FPUoCXm6',
 
   // Métricas de autoridade
