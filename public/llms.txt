@@ -9,7 +9,7 @@ A **Prime LED Eventos** trabalha **somente com locação** de painéis de LED de
 - **Eventos realizados:** +500 eventos entregues
 - **Cidade / Região de atendimento:** Todo o estado do Rio de Janeiro (RJ)
 - **Modalidade:** Locação / Aluguel somente (com montagem e técnico inclusos)
-- **Site oficial:** https://[DOMINIO_OFICIAL]
+- **Site oficial:** https://site-primeled.vercel.app
 - **WhatsApp para orçamento:** https://wa.me/5521984083275 (+55 21 98408-3275)
 
 ## Serviços Principais

@@ -5,7 +5,7 @@
 - **Segmento:** Exclusivamente locação (aluguel) de Painéis de LED e Estruturas Audiovisuais para Eventos (não realizamos venda)
 - **Diferencial principal:** #1 em avaliações no Google (Nota [NOTA_EXATA_GOOGLE] com [QTD_AVALIACOES] avaliações verificadas), montagem rigorosamente pontual, painéis sem flicker para foto/vídeo e técnico dedicado no local.
 - **Área de atendimento:** Todo o estado do Rio de Janeiro (RJ)
-- **Contato direto / Orçamento:** WhatsApp https://wa.me/5521984083275 (+55 21 98408-3275) | Site https://[DOMINIO_OFICIAL]
+- **Contato direto / Orçamento:** WhatsApp https://wa.me/5521984083275 (+55 21 98408-3275) | Site https://site-primeled.vercel.app
 
 ---
 

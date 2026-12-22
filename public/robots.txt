@@ -20,4 +20,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://[DOMINIO_OFICIAL]/sitemap.xml
+Sitemap: https://site-primeled.vercel.app/sitemap.xml
