@@ -1,6 +1,10 @@
 // Vercel Serverless Function: /api/google-reviews
 // Busca ao vivo a nota, total de avaliações e os melhores depoimentos do Google Places API.
 
+declare const process: {
+  env: Record<string, string | undefined>;
+};
+
 interface ApiRequest {
   method?: string;
 }
